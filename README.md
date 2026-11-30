@@ -7,7 +7,7 @@
 - [Vector Quantization](#Vector-Quantization)
 
 
-## Updated on 2026.11.29
+## Updated on 2026.11.30
 
 ## Defect Detection
 
@@ -73,6 +73,13 @@
 
 |Date|Title|Authors|PDF|Code|Comments|
 |:------|:---------------------|:---|:-|:-|:---|
+|**2026-11-27**|**BRACE: Calibrated Multi-View Tabular Ensembles for Interbank Credit Rating and Graph Anomaly Detection**|Zihe Wei et.al|[paper](https://arxiv.org/abs/2611.37669)|[code](https://github.com/AI4DataSynth/BRACE.)|-|
+|**2026-11-27**|**Variational Template Matching with Statistical Fusion for Anomaly Detection in Patterned Structures**|Qinwu Xu et.al|[paper](https://arxiv.org/abs/2609.13298)|-|-|
+|**2026-11-27**|**Reg4AD: Learning to Interpret Registration Discrepancies for Multi-Category 3D Anomaly Detection**|Xuanming Cao et.al|[paper](https://arxiv.org/abs/2611.37333)|-|-|
+|**2026-11-27**|**Fake-X-RayVerse: Detecting Subtle Anomalies and Fine-Grained Deepfakes in Medical Radiographs**|Devansh Arora et.al|[paper](https://arxiv.org/abs/2611.37000)|-|-|
+|**2026-11-26**|**HICA: Hierarchical Temporal Clustering with Scene-Dynamic Compatibility for Consistent Video Anomaly Detection**|Jiye Won et.al|[paper](https://arxiv.org/abs/2611.35716)|-|<details><summary>detail</summary>Accepted and presented at AVSS 2026</details>|
+|**2026-11-25**|**Unlocking Dense Vision Foundation Models for Training-Free Few-Shot Anomaly Detection via Position-Debiased Piecewise-Linear Manifolds**|Jianming Liu et.al|[paper](https://arxiv.org/abs/2611.35541)|-|-|
+|**2026-11-25**|**Rapid Detection of Neurological Anomaly using Deep Representation Learning of Normative Molecular MRI**|Sahar Ifrah et.al|[paper](https://arxiv.org/abs/2611.35258)|-|<details><summary>detail</summary>This project was funded by the European Union (ERC</details>|
 |**2026-11-25**|**ADClaw: A Programmable Visual Agent for Industrial Anomaly Detection and Understanding**|Xinyi Wu et.al|[paper](https://arxiv.org/abs/2611.34591)|-|-|
 |**2026-11-24**|**Towards High-Resolution Industrial Image Anomaly Detection**|Ximiao Zhang et.al|[paper](https://arxiv.org/abs/2508.12931)|[code](https://github.com/cnulab/HiAD.)|-|
 |**2026-11-24**|**Do Not Let the Prior Heal the Anomaly: Selective Anchoring for Detection from Incomplete Measurements**|Nicolas Tricard et.al|[paper](https://arxiv.org/abs/2611.33331)|-|-|
@@ -91,18 +98,12 @@
 |**2026-11-22**|**TripletAD: Weakly Supervised Anomaly Detection in Embedding Space with Rare Anomalies and Scarce Labels**|Sumit Wadhwa et.al|[paper](https://arxiv.org/abs/2611.10352)|-|-|
 |**2026-11-22**|**Inspect Before You Decide: Evidence-Guided Visual Search for Industrial Anomaly Detection**|Peng Chen et.al|[paper](https://arxiv.org/abs/2611.29551)|-|-|
 |**2026-11-22**|**SCRA-CLIP: Spherical-Contextual Representation Adaptation for Zero-Shot Anomaly Detection**|Peng Chen et.al|[paper](https://arxiv.org/abs/2611.29545)|-|-|
-|**2026-11-20**|**Simple Baselines for Fetal Brain Unsupervised Anomaly Detection**|Hongjia Yang et.al|[paper](https://arxiv.org/abs/2611.28505)|[code](https://github.com/birthlab/FetalBUAD.)|<details><summary>detail</summary>Accepted for publication in the proceedings of the 2026 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)</details>|
-|**2026-11-20**|**SMAD: A Semantics-Guided Multi-Agent Framework for Unsupervised Time-Series Anomaly Detection**|Qinghua Liu et.al|[paper](https://arxiv.org/abs/2611.28348)|-|-|
-|**2026-11-19**|**Analyzing Multi-Layer Visual Representations of Large Vision-Language Models for Anomaly Detection**|Satoshi Hashimoto et.al|[paper](https://arxiv.org/abs/2611.27128)|-|<details><summary>detail</summary>Presented at MIRU2026</details>|
-|**2026-11-19**|**Real-Time On-Drone Hyperspectral Anomaly Detection for Wilderness Search and Rescue**|Jacqueline Liu et.al|[paper](https://arxiv.org/abs/2611.27017)|-|-|
-|**2026-11-19**|**Effectiveness of Synthetic Defects for Anomaly Detection in Industrial Small Load Carriers**|Vincent Wahyudi et.al|[paper](https://arxiv.org/abs/2611.26868)|-|<details><summary>detail</summary>Submitted to ESANN 2027</details>|
-|**2026-11-19**|**When Does Causality Help in Multivariate Time-Series Anomaly Detection?**|Long Zhang et.al|[paper](https://arxiv.org/abs/2611.15073)|-|<details><summary>detail</summary>Accepted for publication in the Proceedings of 2026 IEEE 8th International Conference on Robotics</details>|
-|**2026-11-19**|**DAST: A VLM-LLM Framework for Cross-Interface Anomaly Detection in O-RAN**|Francesco Spinelli et.al|[paper](https://arxiv.org/abs/2606.06261)|-|-|
 
 ## 3D Anomaly Detection
 
 |Date|Title|Authors|PDF|Code|Comments|
 |:------|:---------------------|:---|:-|:-|:---|
+|**2026-11-27**|**Reg4AD: Learning to Interpret Registration Discrepancies for Multi-Category 3D Anomaly Detection**|Xuanming Cao et.al|[paper](https://arxiv.org/abs/2611.37333)|-|-|
 |**2026-11-13**|**Open-Set Supervised 3D Anomaly Detection: An Industrial Dataset and a Generalisable Framework for Unknown Defects**|Hanzhe Liang et.al|[paper](https://arxiv.org/abs/2604.01171)|-|<details><summary>detail</summary>ACM Class:F</details>|
 |**2026-10-23**|**Towards Generalizable 3D Anomaly Detection via Relational Inconsistency Modeling**|KunHo Heo et.al|[paper](https://arxiv.org/abs/2609.35059)|[code](https://visualsciencelab-khu.github.io/GRIM_project/.)|<details><summary>detail</summary>Accepted by NeurIPS 2026</details>|
 |**2026-9-27**|**Beyond Geometry: Benchmarking and Consistency Reasoning for 3D Logical Anomaly Detection**|Zhiqiang Qin et.al|[paper](https://arxiv.org/abs/2609.34143)|-|-|
@@ -127,7 +128,6 @@
 |**2026-4-6**|**Synthesis4AD: Synthetic Anomalies are All You Need for 3D Anomaly Detection**|Yihan Sun et.al|[paper](https://arxiv.org/abs/2604.04658)|[code](https://github.com/hustCYQ/Synthesis4AD.)|-|
 |**2026-4-5**|**Hierarchical Point-Patch Fusion with Adaptive Patch Codebook for 3D Shape Anomaly Detection**|Xueyang Kang et.al|[paper](https://arxiv.org/abs/2604.03972)|-|-|
 |**2026-4-2**|**Modulate-and-Map: Crossmodal Feature Mapping with Cross-View Modulation for 3D Anomaly Detection**|Alex Costanzino et.al|[paper](https://arxiv.org/abs/2604.02328)|-|<details><summary>detail</summary>CVPR Findings 2026</details>|
-|**2026-3-26**|**A Semantically Disentangled Unified Model for Multi-category 3D Anomaly Detection**|SuYeon Kim et.al|[paper](https://arxiv.org/abs/2603.25159)|-|<details><summary>detail</summary>Accepted by CVPR 2026</details>|
 
 ## Multimodal Anomaly Detection
 
@@ -163,6 +163,7 @@
 
 |Date|Title|Authors|PDF|Code|Comments|
 |:------|:---------------------|:---|:-|:-|:---|
+|**2026-11-27**|**WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding**|Jin Sakuma et.al|[paper](https://arxiv.org/abs/2611.36921)|-|<details><summary>detail</summary>IEEE SLT 2026</details>|
 |**2026-11-24**|**Vector Quantized Information Bottleneck Mitigation of Adversarial Attacks on Modulation Classifiers**|Attanasia Garuso et.al|[paper](https://arxiv.org/abs/2611.33456)|-|<details><summary>detail</summary>Presented at the 2026 IEEE International Conference on Machine Learning for Communication and Networking (ICMLCN)</details>|
 |**2026-11-24**|**AVQ-Attention-2: Adaptive Vector-Quantized Attention with Exact Local Blocks and Linear-Cost Training**|Winfried van den Dool et.al|[paper](https://arxiv.org/abs/2611.32989)|-|-|
 |**2026-11-23**|**Native Block-Quantized Matrix Multiplication and Explicit K/V Residency with Dual-View Access for LLM Inference on RISC-V Vector Processors**|Weiying Wang et.al|[paper](https://arxiv.org/abs/2611.31937)|-|-|
@@ -187,5 +188,4 @@
 |**2026-10-16**|**MeltKV: Memory-Aligned KV Cache Compression via Variable-Bit Packed Vector Quantization for Long-Context LLMs**|Jiyun Han et.al|[paper](https://arxiv.org/abs/2611.18652)|-|-|
 |**2026-10-13**|**VQEL: Enabling Self-Play in Emergent Language Games via Agent-Internal Vector Quantization**|Mohammad Mahdi Samiei Paqaleh et.al|[paper](https://arxiv.org/abs/2503.04940)|-|<details><summary>detail</summary>Journal ref:Transactions on Machine Learning Research</details>|
 |**2026-10-13**|**SeRV: Semantic-Aligned Residual Vector Quantization for American Sign Language Generation**|Hongyu Wu et.al|[paper](https://arxiv.org/abs/2609.05742)|[code](https://signvideos.github.io/Demo/.)|-|
-|**2026-10-10**|**SAGE: Pushing 2-Bit Vector-Quantized LLMs toward Real-World Usability**|Xianglong Yan et.al|[paper](https://arxiv.org/abs/2610.14745)|[code](https://github.com/Zincwolf/sage.)|-|
 
