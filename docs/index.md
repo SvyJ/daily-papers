@@ -7,7 +7,7 @@
 - [Vector Quantization](#Vector-Quantization)
 
 
-## Updated on 2026.11.30
+## Updated on 2026.12.01
 
 ## Defect Detection
 
@@ -73,6 +73,14 @@
 
 |Date|Title|Authors|PDF|Code|Comments|
 |:------|:---------------------|:---|:-|:-|:---|
+|**2026-11-30**|**ReTTT-AD: Test-Time Training Neighborhood Prediction for Zero-Shot Anomaly Detection**|Ke Xu et.al|[paper](https://arxiv.org/abs/2611.41558)|-|-|
+|**2026-11-30**|**MuTGN: A Multilinear Tensor-based Autoencoder for Anomaly Detection in Temporal Graphs**|Maryam Rahmani et.al|[paper](https://arxiv.org/abs/2611.41244)|-|<details><summary>detail</summary>Conference preprint</details>|
+|**2026-11-30**|**DecisionAD: Training-Free Anomaly Detection with Consistent Answers and Visual Evidence**|Woojun Lee et.al|[paper](https://arxiv.org/abs/2611.41111)|-|-|
+|**2026-11-30**|**Looking Within: Training-Free Zero-Shot Point Cloud Anomaly Detection via Affine Self-Modeling**|Zhiqiang Qin et.al|[paper](https://arxiv.org/abs/2611.40547)|-|-|
+|**2026-11-29**|**Temporal Relational Fingerprint-Guided Normality Learning for Time-Series Anomaly Detection**|Junxin Lu et.al|[paper](https://arxiv.org/abs/2611.40311)|[code](https://github.com/JunxinLu001/ReFi-TS.)|-|
+|**2026-11-29**|**Capacity-equilibrium reconstruction for multi-class anomaly detection in image-based inspection**|Tian Zhang et.al|[paper](https://arxiv.org/abs/2611.39483)|-|-|
+|**2026-11-29**|**LLmFPCA-detect: Calibrated Anomaly Detection with Local Evidence in Sparse Longitudinal Texts**|Prasanjit Dubey et.al|[paper](https://arxiv.org/abs/2512.14604)|-|-|
+|**2026-11-27**|**Detecting Security Threats from Logon Data: A Technical Framework for Baseline-Relative Anomaly Detection with Expert-Derived Threat Tagging in SaaS Systems**|Naga Lakshmi Subha Pavan Kumar Ghantasala et.al|[paper](https://arxiv.org/abs/2611.38480)|-|-|
 |**2026-11-27**|**BRACE: Calibrated Multi-View Tabular Ensembles for Interbank Credit Rating and Graph Anomaly Detection**|Zihe Wei et.al|[paper](https://arxiv.org/abs/2611.37669)|[code](https://github.com/AI4DataSynth/BRACE.)|-|
 |**2026-11-27**|**Variational Template Matching with Statistical Fusion for Anomaly Detection in Patterned Structures**|Qinwu Xu et.al|[paper](https://arxiv.org/abs/2609.13298)|-|-|
 |**2026-11-27**|**Reg4AD: Learning to Interpret Registration Discrepancies for Multi-Category 3D Anomaly Detection**|Xuanming Cao et.al|[paper](https://arxiv.org/abs/2611.37333)|-|-|
@@ -81,6 +89,7 @@
 |**2026-11-25**|**Unlocking Dense Vision Foundation Models for Training-Free Few-Shot Anomaly Detection via Position-Debiased Piecewise-Linear Manifolds**|Jianming Liu et.al|[paper](https://arxiv.org/abs/2611.35541)|-|-|
 |**2026-11-25**|**Rapid Detection of Neurological Anomaly using Deep Representation Learning of Normative Molecular MRI**|Sahar Ifrah et.al|[paper](https://arxiv.org/abs/2611.35258)|-|<details><summary>detail</summary>This project was funded by the European Union (ERC</details>|
 |**2026-11-25**|**ADClaw: A Programmable Visual Agent for Industrial Anomaly Detection and Understanding**|Xinyi Wu et.al|[paper](https://arxiv.org/abs/2611.34591)|-|-|
+|**2026-11-25**|**Beyond Isolated Patch Matching: Dual-Scale Common-Mode Suppression for Training-Free Few-Shot Anomaly Detection**|Ning Zhu et.al|[paper](https://arxiv.org/abs/2611.38044)|-|-|
 |**2026-11-24**|**Towards High-Resolution Industrial Image Anomaly Detection**|Ximiao Zhang et.al|[paper](https://arxiv.org/abs/2508.12931)|[code](https://github.com/cnulab/HiAD.)|-|
 |**2026-11-24**|**Do Not Let the Prior Heal the Anomaly: Selective Anchoring for Detection from Incomplete Measurements**|Nicolas Tricard et.al|[paper](https://arxiv.org/abs/2611.33331)|-|-|
 |**2026-11-24**|**ProX-MAD: Aggregating Spatial Context into Representative Proxies for Few-shot Medical Anomaly Detection**|Seunghyun Oh et.al|[paper](https://arxiv.org/abs/2611.32941)|-|<details><summary>detail</summary>ACCV 2026</details>|
@@ -89,15 +98,6 @@
 |**2026-11-24**|**UnifiedAD: One-Shot Anomaly Detection across Modalities via Evidence Calibration**|Shangze Li et.al|[paper](https://arxiv.org/abs/2611.32551)|-|-|
 |**2026-11-24**|**One Subspace Is Not Enough: LocalSubspaceAD for Training-Free Few-Shot Anomaly Detection**|Daniel Pröll et.al|[paper](https://arxiv.org/abs/2611.32424)|-|-|
 |**2026-11-24**|**Towards Explainable Industrial Anomaly Detection via Knowledge-Guided Latent Reasoning**|Peng Chen et.al|[paper](https://arxiv.org/abs/2602.09850)|[code](https://github.com/chenpeng052/Reason-IAD.)|-|
-|**2026-11-24**|**AdapTS: Lightweight Teacher-Student Approach for Multi-Class and Continual Visual Anomaly Detection**|Manuel Barusco et.al|[paper](https://arxiv.org/abs/2603.17530)|-|-|
-|**2026-11-24**|**VIDE : Training-Free Video Anomaly Detection via Visual Intrinsic Distribution Estimation**|Kevin D. Nguetche et.al|[paper](https://arxiv.org/abs/2611.32138)|-|-|
-|**2026-11-24**|**Scale-Robust and Global-Aware Representation Learning for Multivariate Time Series Anomaly Detection**|Gyuwon Lee et.al|[paper](https://arxiv.org/abs/2611.32033)|-|-|
-|**2026-11-23**|**MADJEPA: Enhanced Multi-Stage Joint-Embedding Predictive Architecture for Medical Anomaly Detection**|Ioana-Sabina Stoian et.al|[paper](https://arxiv.org/abs/2611.25194)|[code](https://github.com/Sabina085/madjepa.)|<details><summary>detail</summary>WACV 2027</details>|
-|**2026-11-23**|**Toward a Scalable and Adaptive Evaluation Measure for Time Series Anomaly Detection**|Emmanouil Sylligardos et.al|[paper](https://arxiv.org/abs/2611.30385)|[code](https://github.com/sylligardos/autovus)|-|
-|**2026-11-22**|**From Patterns to Threats: A Deep Learning Model for Anomaly Detection in Cyber-Physical Systems**|Kayode L. Ogunsusi et.al|[paper](https://arxiv.org/abs/2611.29903)|-|<details><summary>detail</summary>Journal ref:World Journal of Advanced Research and Reviews</details>|
-|**2026-11-22**|**TripletAD: Weakly Supervised Anomaly Detection in Embedding Space with Rare Anomalies and Scarce Labels**|Sumit Wadhwa et.al|[paper](https://arxiv.org/abs/2611.10352)|-|-|
-|**2026-11-22**|**Inspect Before You Decide: Evidence-Guided Visual Search for Industrial Anomaly Detection**|Peng Chen et.al|[paper](https://arxiv.org/abs/2611.29551)|-|-|
-|**2026-11-22**|**SCRA-CLIP: Spherical-Contextual Representation Adaptation for Zero-Shot Anomaly Detection**|Peng Chen et.al|[paper](https://arxiv.org/abs/2611.29545)|-|-|
 
 ## 3D Anomaly Detection
 
