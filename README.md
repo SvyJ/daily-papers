@@ -7,7 +7,7 @@
 - [Vector Quantization](#Vector-Quantization)
 
 
-## Updated on 2026.12.01
+## Updated on 2026.12.02
 
 ## Defect Detection
 
@@ -43,6 +43,8 @@
 
 |Date|Title|Authors|PDF|Code|Comments|
 |:------|:---------------------|:---|:-|:-|:---|
+|**2026-12-1**|**Segmentation and quantification of surface defects in 3D reconstructions for damage assessment and inspection**|Jonathan Sterckx et.al|[paper](https://arxiv.org/abs/2612.01388)|-|-|
+|**2026-12-1**|**TKRL: Targeted Knowledge Rectification Learning Against Teacher-Originated Defects in Domain Continual Segmentation**|Zhanshi Zhu et.al|[paper](https://arxiv.org/abs/2612.01292)|[code](https://github.com/PerceptionComputingLab/TKRL_DCMIS)|<details><summary>detail</summary>Published in IEEE Journal of Biomedical and Health Informatics (2026)</details>|
 |**2026-11-15**|**Morphology-Decoupled Segmentation for Multiple Tunnel Defects Under Complex Environments**|Mohan Ren et.al|[paper](https://arxiv.org/abs/2611.19981)|-|-|
 |**2026-9-29**|**DCM-SAM: Defect-Conditioned Mixture of LoRA Experts for NPU-Deployed AM Defect Segmentation**|Md Mushfiqur Rahaman et.al|[paper](https://arxiv.org/abs/2609.38811)|[code](https://github.com/MushfiqShovon/DCM-SAM.)|-|
 |**2026-9-18**|**P$^3$-SAM: SAM with Perceptual Parallel Prompt for Few-Shot Strip Steel Surface Defect Segmentation**|Qian Xu et.al|[paper](https://arxiv.org/abs/2609.21424)|-|<details><summary>detail</summary>Accepted by ICME 2026</details>|
@@ -66,18 +68,24 @@
 |**2025-8-6**|**MultiADS: Defect-aware Supervision for Multi-type Anomaly Detection and Segmentation in Zero-Shot Learning**|Ylli Sadikaj et.al|[paper](https://arxiv.org/abs/2504.06740)|-|-|
 |**2025-7-23**|**Exploring Active Learning for Semiconductor Defect Segmentation**|Lile Cai et.al|[paper](https://arxiv.org/abs/2507.17359)|-|<details><summary>detail</summary>accepted to ICIP 2022</details>|
 |**2025-7-14**|**Advancing Automatic Photovoltaic Defect Detection using Semi-Supervised Semantic Segmentation of Electroluminescence Images**|Abhishek Jha et.al|[paper](https://arxiv.org/abs/2404.13693)|[code](https://github.com/abj247/PV-S3.)|-|
-|**2025-6-28**|**Region-Aware CAM: High-Resolution Weakly-Supervised Defect Segmentation via Salient Region Perception**|Hang-Cheng Dong et.al|[paper](https://arxiv.org/abs/2506.22866)|-|-|
-|**2025-6-24**|**Evolutionary computing-based image segmentation method to detect defects and features in Additive Friction Stir Deposition Process**|Akshansh Mishra et.al|[paper](https://arxiv.org/abs/2507.00046)|-|-|
 
 ## Anomaly Detection
 
 |Date|Title|Authors|PDF|Code|Comments|
 |:------|:---------------------|:---|:-|:-|:---|
+|**2026-12-1**|**Temporal Relational Fingerprint-Guided Normality Learning for Time-Series Anomaly Detection**|Junxin Lu et.al|[paper](https://arxiv.org/abs/2611.40311)|[code](https://github.com/JunxinLu001/ReFi-TS.)|-|
+|**2026-12-1**|**Revisiting Few-Shot Multimodal Anomaly Detection without Heuristic Pre- and Post-Processing**|Moritz Aberle et.al|[paper](https://arxiv.org/abs/2612.02050)|-|-|
+|**2026-12-1**|**Does Stronger CLIP Generalization Transfer to Zero-Shot Anomaly Detection?**|Jinwoo Jang et.al|[paper](https://arxiv.org/abs/2612.01956)|[code](https://github.com/jinwwo/TrendAD.)|-|
+|**2026-12-1**|**SF-DST: Adapting Vision-Language Models for Anomaly Detection via Asymmetric Modulation and A-LoRA**|Zhipeng Wang et.al|[paper](https://arxiv.org/abs/2612.01552)|-|<details><summary>detail</summary>Accepted by NeurIPS 2026</details>|
+|**2026-12-1**|**Antithetic Flow-Matching Residuals for Multi-Class Anomaly Detection**|Shayan Shashaani et.al|[paper](https://arxiv.org/abs/2612.01546)|[code](https://github.com/Vshayan/Antithetic-Flow-Matching.)|-|
+|**2026-12-1**|**Feature-Based Knowledge Distillation for Lightweight Vibration Sensing and Bearing Anomaly Detection**|Po-Heng Chou et.al|[paper](https://arxiv.org/abs/2612.01083)|-|-|
+|**2026-11-30**|**Does Continual Anomaly Detection Require Continual Training?**|Joongwon Chae et.al|[paper](https://arxiv.org/abs/2601.01856)|-|-|
+|**2026-11-30**|**ShiftBench: A Robustness Benchmark for Industrial Visual Anomaly Detection under Distribution Shift**|Farhad Nouri et.al|[paper](https://arxiv.org/abs/2612.00491)|[code](https://github.com/v-Farhad/ShiftBench.)|-|
 |**2026-11-30**|**ReTTT-AD: Test-Time Training Neighborhood Prediction for Zero-Shot Anomaly Detection**|Ke Xu et.al|[paper](https://arxiv.org/abs/2611.41558)|-|-|
 |**2026-11-30**|**MuTGN: A Multilinear Tensor-based Autoencoder for Anomaly Detection in Temporal Graphs**|Maryam Rahmani et.al|[paper](https://arxiv.org/abs/2611.41244)|-|<details><summary>detail</summary>Conference preprint</details>|
+|**2026-11-30**|**We Need to Rethink Benchmarking in Anomaly Detection**|Philipp Röchner et.al|[paper](https://arxiv.org/abs/2507.15584)|-|-|
 |**2026-11-30**|**DecisionAD: Training-Free Anomaly Detection with Consistent Answers and Visual Evidence**|Woojun Lee et.al|[paper](https://arxiv.org/abs/2611.41111)|-|-|
 |**2026-11-30**|**Looking Within: Training-Free Zero-Shot Point Cloud Anomaly Detection via Affine Self-Modeling**|Zhiqiang Qin et.al|[paper](https://arxiv.org/abs/2611.40547)|-|-|
-|**2026-11-29**|**Temporal Relational Fingerprint-Guided Normality Learning for Time-Series Anomaly Detection**|Junxin Lu et.al|[paper](https://arxiv.org/abs/2611.40311)|[code](https://github.com/JunxinLu001/ReFi-TS.)|-|
 |**2026-11-29**|**Capacity-equilibrium reconstruction for multi-class anomaly detection in image-based inspection**|Tian Zhang et.al|[paper](https://arxiv.org/abs/2611.39483)|-|-|
 |**2026-11-29**|**LLmFPCA-detect: Calibrated Anomaly Detection with Local Evidence in Sparse Longitudinal Texts**|Prasanjit Dubey et.al|[paper](https://arxiv.org/abs/2512.14604)|-|-|
 |**2026-11-27**|**Detecting Security Threats from Logon Data: A Technical Framework for Baseline-Relative Anomaly Detection with Expert-Derived Threat Tagging in SaaS Systems**|Naga Lakshmi Subha Pavan Kumar Ghantasala et.al|[paper](https://arxiv.org/abs/2611.38480)|-|-|
@@ -90,14 +98,6 @@
 |**2026-11-25**|**Rapid Detection of Neurological Anomaly using Deep Representation Learning of Normative Molecular MRI**|Sahar Ifrah et.al|[paper](https://arxiv.org/abs/2611.35258)|-|<details><summary>detail</summary>This project was funded by the European Union (ERC</details>|
 |**2026-11-25**|**ADClaw: A Programmable Visual Agent for Industrial Anomaly Detection and Understanding**|Xinyi Wu et.al|[paper](https://arxiv.org/abs/2611.34591)|-|-|
 |**2026-11-25**|**Beyond Isolated Patch Matching: Dual-Scale Common-Mode Suppression for Training-Free Few-Shot Anomaly Detection**|Ning Zhu et.al|[paper](https://arxiv.org/abs/2611.38044)|-|-|
-|**2026-11-24**|**Towards High-Resolution Industrial Image Anomaly Detection**|Ximiao Zhang et.al|[paper](https://arxiv.org/abs/2508.12931)|[code](https://github.com/cnulab/HiAD.)|-|
-|**2026-11-24**|**Do Not Let the Prior Heal the Anomaly: Selective Anchoring for Detection from Incomplete Measurements**|Nicolas Tricard et.al|[paper](https://arxiv.org/abs/2611.33331)|-|-|
-|**2026-11-24**|**ProX-MAD: Aggregating Spatial Context into Representative Proxies for Few-shot Medical Anomaly Detection**|Seunghyun Oh et.al|[paper](https://arxiv.org/abs/2611.32941)|-|<details><summary>detail</summary>ACCV 2026</details>|
-|**2026-11-24**|**FourStat: A Dual AutoEncoder Leveraging Frequency and Stationarity for Time Series Anomaly Detection**|Saman Hadian et.al|[paper](https://arxiv.org/abs/2611.32714)|-|<details><summary>detail</summary>MSC Class:68T07 (Primary) 62M10 (Secondary)</details>|
-|**2026-11-24**|**On the Effectiveness of Resampling for Supervised Graph Anomaly Detection**|Cyril Perosino et.al|[paper](https://arxiv.org/abs/2611.32598)|-|-|
-|**2026-11-24**|**UnifiedAD: One-Shot Anomaly Detection across Modalities via Evidence Calibration**|Shangze Li et.al|[paper](https://arxiv.org/abs/2611.32551)|-|-|
-|**2026-11-24**|**One Subspace Is Not Enough: LocalSubspaceAD for Training-Free Few-Shot Anomaly Detection**|Daniel Pröll et.al|[paper](https://arxiv.org/abs/2611.32424)|-|-|
-|**2026-11-24**|**Towards Explainable Industrial Anomaly Detection via Knowledge-Guided Latent Reasoning**|Peng Chen et.al|[paper](https://arxiv.org/abs/2602.09850)|[code](https://github.com/chenpeng052/Reason-IAD.)|-|
 
 ## 3D Anomaly Detection
 
@@ -133,6 +133,7 @@
 
 |Date|Title|Authors|PDF|Code|Comments|
 |:------|:---------------------|:---|:-|:-|:---|
+|**2026-12-1**|**Revisiting Few-Shot Multimodal Anomaly Detection without Heuristic Pre- and Post-Processing**|Moritz Aberle et.al|[paper](https://arxiv.org/abs/2612.02050)|-|-|
 |**2026-11-18**|**AggCLIP: Aggregating CLIP for Zero-Shot Multimodal Anomaly Detection**|Zhi Li et.al|[paper](https://arxiv.org/abs/2611.24643)|-|-|
 |**2026-11-18**|**Fuse Before Reconstruct: A Novel Reconstruction Paradigm for Multimodal Industrial Anomaly Detection**|Zhi Li et.al|[paper](https://arxiv.org/abs/2611.24541)|[code](https://github.com/LiZhi-CASIA/FBR)|<details><summary>detail</summary>Preprint before peer review</details>|
 |**2026-11-6**|**Multimodal Training with Knowledge Traction for Video Anomaly Detection**|Xiao Tan et.al|[paper](https://arxiv.org/abs/2611.09536)|-|-|
@@ -157,12 +158,12 @@
 |**2026-7-2**|**CL-Anomaly: Layer-Adaptive Mixture-of-Experts with Multimodal Large Language Model for Continual Learning in Anomaly Detection**|Wen Dong et.al|[paper](https://arxiv.org/abs/2607.02930)|[code](https://github.com/WenDongyp/CL-Anomaly.)|-|
 |**2026-6-26**|**RobustMAD: Evaluating Real-World Robustness of Multimodal Small Language Models for Deployable Anomaly Detection Assistants**|Anushiya Arunan et.al|[paper](https://arxiv.org/abs/2607.16243)|[code](https://github.com/en-research/RobustMAD.)|<details><summary>detail</summary>Accepted for publication in Transactions on Machine Learning Research (TMLR)</details>|
 |**2026-5-31**|**AnomSeer: Reinforcing Multimodal LLMs to Reason for Time-Series Anomaly Detection**|Junru Zhang et.al|[paper](https://arxiv.org/abs/2602.08868)|-|<details><summary>detail</summary>ICML 2026</details>|
-|**2026-5-18**|**Are Multimodal LLMs Ready for Surveillance? A Reality Check on Zero-Shot Anomaly Detection in the Wild**|Shanle Yao et.al|[paper](https://arxiv.org/abs/2603.04727)|-|-|
 
 ## Vector Quantization
 
 |Date|Title|Authors|PDF|Code|Comments|
 |:------|:---------------------|:---|:-|:-|:---|
+|**2026-11-30**|**SiftMax: Progressive MaxSim Reranking with Quantization Bounds for Multi-vector Retrieval**|Ximu Zeng et.al|[paper](https://arxiv.org/abs/2612.00706)|-|-|
 |**2026-11-27**|**WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding**|Jin Sakuma et.al|[paper](https://arxiv.org/abs/2611.36921)|-|<details><summary>detail</summary>IEEE SLT 2026</details>|
 |**2026-11-24**|**Vector Quantized Information Bottleneck Mitigation of Adversarial Attacks on Modulation Classifiers**|Attanasia Garuso et.al|[paper](https://arxiv.org/abs/2611.33456)|-|<details><summary>detail</summary>Presented at the 2026 IEEE International Conference on Machine Learning for Communication and Networking (ICMLCN)</details>|
 |**2026-11-24**|**AVQ-Attention-2: Adaptive Vector-Quantized Attention with Exact Local Blocks and Linear-Cost Training**|Winfried van den Dool et.al|[paper](https://arxiv.org/abs/2611.32989)|-|-|
@@ -187,5 +188,4 @@
 |**2026-10-19**|**VQActFlow: Vector-Quantized Action Mode Steering for Multi-Task Robot Manipulation**|Zhigen Zhao et.al|[paper](https://arxiv.org/abs/2606.21600)|[code](https://vqactflow.github.io/vqactflow/)|-|
 |**2026-10-16**|**MeltKV: Memory-Aligned KV Cache Compression via Variable-Bit Packed Vector Quantization for Long-Context LLMs**|Jiyun Han et.al|[paper](https://arxiv.org/abs/2611.18652)|-|-|
 |**2026-10-13**|**VQEL: Enabling Self-Play in Emergent Language Games via Agent-Internal Vector Quantization**|Mohammad Mahdi Samiei Paqaleh et.al|[paper](https://arxiv.org/abs/2503.04940)|-|<details><summary>detail</summary>Journal ref:Transactions on Machine Learning Research</details>|
-|**2026-10-13**|**SeRV: Semantic-Aligned Residual Vector Quantization for American Sign Language Generation**|Hongyu Wu et.al|[paper](https://arxiv.org/abs/2609.05742)|[code](https://signvideos.github.io/Demo/.)|-|
 
