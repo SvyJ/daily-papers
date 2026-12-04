@@ -73,6 +73,13 @@
 
 |Date|Title|Authors|PDF|Code|Comments|
 |:------|:---------------------|:---|:-|:-|:---|
+|**2026-12-3**|**DREP: Diffusion Response and Evolution Profiles for Multivariate Time Series Anomaly Detection**|Xu Su et.al|[paper](https://arxiv.org/abs/2612.05681)|-|<details><summary>detail</summary>AAAI 2027</details>|
+|**2026-12-3**|**PvP: Intent-Conditioned Anomaly Detection Against Tool Poisoning Attacks in Agentic AI**|Max de Leeuw et.al|[paper](https://arxiv.org/abs/2612.05593)|[code](https://github.com/imperador/anomaly-detection-agentic-ai)|<details><summary>detail</summary>This work has been submitted to the Journal of Information Security and Applications (JISA) for review</details>|
+|**2026-12-3**|**When Visual Adaptation Erodes Text Anchors: Cross-Model Anchor Sharing for Zero-Shot Anomaly Detection**|Wenyang Liu et.al|[paper](https://arxiv.org/abs/2612.05319)|[code](https://github.com/wenyang001/CoMAS.)|-|
+|**2026-12-3**|**The Good, the Bad, and the Spurious: Interpreting and Editing Sparse Features in Vision-Language Models for Video Anomaly Detection**|Juheon Park et.al|[paper](https://arxiv.org/abs/2612.05272)|-|-|
+|**2026-12-3**|**CADE: Continual Weakly-supervised Video Anomaly Detection with Ensembles**|Satoshi Hashimoto et.al|[paper](https://arxiv.org/abs/2512.06840)|-|<details><summary>detail</summary>WACV 2026</details>|
+|**2026-12-2**|**OWA-LAD: Open-World Agentic Component Modeling for Training-Free Logical Anomaly Detection**|Chao Huang et.al|[paper](https://arxiv.org/abs/2612.04956)|-|-|
+|**2026-12-2**|**PVBoost: Posterior-Calibrated Variance Boosting for Time-Series Anomaly Detection**|Qinghua Liu et.al|[paper](https://arxiv.org/abs/2612.04721)|-|-|
 |**2026-12-2**|**Superlog Photon 1.0: Matching Frontier LLM Accuracy in Log Anomaly Detection at 65,000x Lower Latency on CPU**|Arseniy Shishaev et.al|[paper](https://arxiv.org/abs/2612.04258)|[code](https://github.com/superloglabs/photon.)|-|
 |**2026-12-2**|**PhysTan: Physical Reference Geometry for Training-Free Few-Shot Multimodal 3D Anomaly Detection**|Ning Zhu et.al|[paper](https://arxiv.org/abs/2612.04157)|-|-|
 |**2026-12-2**|**Data-Usage Protocols in Industrial Anomaly Detection: A Critical Review of Comparison Boundaries and Deployment Requirements**|Jinshan Zhang et.al|[paper](https://arxiv.org/abs/2612.03819)|-|-|
@@ -91,13 +98,6 @@
 |**2026-11-30**|**Does Continual Anomaly Detection Require Continual Training?**|Joongwon Chae et.al|[paper](https://arxiv.org/abs/2601.01856)|-|-|
 |**2026-11-30**|**ShiftBench: A Robustness Benchmark for Industrial Visual Anomaly Detection under Distribution Shift**|Farhad Nouri et.al|[paper](https://arxiv.org/abs/2612.00491)|[code](https://github.com/v-Farhad/ShiftBench.)|-|
 |**2026-11-30**|**ReTTT-AD: Test-Time Training Neighborhood Prediction for Zero-Shot Anomaly Detection**|Ke Xu et.al|[paper](https://arxiv.org/abs/2611.41558)|-|-|
-|**2026-11-30**|**MuTGN: A Multilinear Tensor-based Autoencoder for Anomaly Detection in Temporal Graphs**|Maryam Rahmani et.al|[paper](https://arxiv.org/abs/2611.41244)|-|<details><summary>detail</summary>Conference preprint</details>|
-|**2026-11-30**|**We Need to Rethink Benchmarking in Anomaly Detection**|Philipp Röchner et.al|[paper](https://arxiv.org/abs/2507.15584)|-|-|
-|**2026-11-30**|**DecisionAD: Training-Free Anomaly Detection with Consistent Answers and Visual Evidence**|Woojun Lee et.al|[paper](https://arxiv.org/abs/2611.41111)|-|-|
-|**2026-11-30**|**Looking Within: Training-Free Zero-Shot Point Cloud Anomaly Detection via Affine Self-Modeling**|Zhiqiang Qin et.al|[paper](https://arxiv.org/abs/2611.40547)|-|-|
-|**2026-11-29**|**Capacity-equilibrium reconstruction for multi-class anomaly detection in image-based inspection**|Tian Zhang et.al|[paper](https://arxiv.org/abs/2611.39483)|-|-|
-|**2026-11-29**|**LLmFPCA-detect: Calibrated Anomaly Detection with Local Evidence in Sparse Longitudinal Texts**|Prasanjit Dubey et.al|[paper](https://arxiv.org/abs/2512.14604)|-|-|
-|**2026-11-27**|**Detecting Security Threats from Logon Data: A Technical Framework for Baseline-Relative Anomaly Detection with Expert-Derived Threat Tagging in SaaS Systems**|Naga Lakshmi Subha Pavan Kumar Ghantasala et.al|[paper](https://arxiv.org/abs/2611.38480)|-|-|
 
 ## 3D Anomaly Detection
 
@@ -163,6 +163,7 @@
 
 |Date|Title|Authors|PDF|Code|Comments|
 |:------|:---------------------|:---|:-|:-|:---|
+|**2026-12-3**|**E8Q: Near-Optimal Low-Bit Vector Quantization Leveraging E8 Lattice Geometry for Fast Vector Search**|Shuhang Lu et.al|[paper](https://arxiv.org/abs/2612.06162)|-|-|
 |**2026-12-2**|**How Much Precision Does FHRR Need? Hardware-Efficient Vector Symbolic Computing with Quantized Phases**|Shay Snyder et.al|[paper](https://arxiv.org/abs/2604.25939)|-|-|
 |**2026-11-30**|**SiftMax: Progressive MaxSim Reranking with Quantization Bounds for Multi-vector Retrieval**|Ximu Zeng et.al|[paper](https://arxiv.org/abs/2612.00706)|-|-|
 |**2026-11-27**|**WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding**|Jin Sakuma et.al|[paper](https://arxiv.org/abs/2611.36921)|-|<details><summary>detail</summary>IEEE SLT 2026</details>|
@@ -187,5 +188,4 @@
 |**2026-10-22**|**SQuAT: Spherical Lattice Vector Quantization-Aware Training**|Sebastian Loeschcke et.al|[paper](https://arxiv.org/abs/2610.31412)|-|-|
 |**2026-10-22**|**Extreme Compression of Per-Layer Embeddings via Cross-Layer Latent Vector Quantization**|Jiacheng Liu et.al|[paper](https://arxiv.org/abs/2610.31309)|[code](https://github.com/VILA-Lab/optic)|<details><summary>detail</summary>Code at https://github</details>|
 |**2026-10-19**|**VQActFlow: Vector-Quantized Action Mode Steering for Multi-Task Robot Manipulation**|Zhigen Zhao et.al|[paper](https://arxiv.org/abs/2606.21600)|[code](https://vqactflow.github.io/vqactflow/)|-|
-|**2026-10-16**|**MeltKV: Memory-Aligned KV Cache Compression via Variable-Bit Packed Vector Quantization for Long-Context LLMs**|Jiyun Han et.al|[paper](https://arxiv.org/abs/2611.18652)|-|-|
 
