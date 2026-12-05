@@ -7,7 +7,7 @@
 - [Vector Quantization](#Vector-Quantization)
 
 
-## Updated on 2026.12.04
+## Updated on 2026.12.05
 
 ## Defect Detection
 
