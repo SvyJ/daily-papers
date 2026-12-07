@@ -7,7 +7,7 @@
 - [Vector Quantization](#Vector-Quantization)
 
 
-## Updated on 2026.12.06
+## Updated on 2026.12.07
 
 ## Defect Detection
 
@@ -73,6 +73,7 @@
 
 |Date|Title|Authors|PDF|Code|Comments|
 |:------|:---------------------|:---|:-|:-|:---|
+|**2026-12-3**|**CarlAnomaly: A Large-Scale Multimodal Anomaly Detection Benchmark for Autonomous Driving**|Konstantin Kirchheim et.al|[paper](https://arxiv.org/abs/2612.06583)|[code](https://www.carlanomaly.de.)|-|
 |**2026-12-3**|**DREP: Diffusion Response and Evolution Profiles for Multivariate Time Series Anomaly Detection**|Xu Su et.al|[paper](https://arxiv.org/abs/2612.05681)|-|<details><summary>detail</summary>AAAI 2027</details>|
 |**2026-12-3**|**PvP: Intent-Conditioned Anomaly Detection Against Tool Poisoning Attacks in Agentic AI**|Max de Leeuw et.al|[paper](https://arxiv.org/abs/2612.05593)|[code](https://github.com/imperador/anomaly-detection-agentic-ai)|<details><summary>detail</summary>This work has been submitted to the Journal of Information Security and Applications (JISA) for review</details>|
 |**2026-12-3**|**When Visual Adaptation Erodes Text Anchors: Cross-Model Anchor Sharing for Zero-Shot Anomaly Detection**|Wenyang Liu et.al|[paper](https://arxiv.org/abs/2612.05319)|[code](https://github.com/wenyang001/CoMAS.)|-|
@@ -97,7 +98,6 @@
 |**2026-12-1**|**Feature-Based Knowledge Distillation for Lightweight Vibration Sensing and Bearing Anomaly Detection**|Po-Heng Chou et.al|[paper](https://arxiv.org/abs/2612.01083)|-|-|
 |**2026-11-30**|**Does Continual Anomaly Detection Require Continual Training?**|Joongwon Chae et.al|[paper](https://arxiv.org/abs/2601.01856)|-|-|
 |**2026-11-30**|**ShiftBench: A Robustness Benchmark for Industrial Visual Anomaly Detection under Distribution Shift**|Farhad Nouri et.al|[paper](https://arxiv.org/abs/2612.00491)|[code](https://github.com/v-Farhad/ShiftBench.)|-|
-|**2026-11-30**|**ReTTT-AD: Test-Time Training Neighborhood Prediction for Zero-Shot Anomaly Detection**|Ke Xu et.al|[paper](https://arxiv.org/abs/2611.41558)|-|-|
 
 ## 3D Anomaly Detection
 
@@ -133,6 +133,7 @@
 
 |Date|Title|Authors|PDF|Code|Comments|
 |:------|:---------------------|:---|:-|:-|:---|
+|**2026-12-3**|**CarlAnomaly: A Large-Scale Multimodal Anomaly Detection Benchmark for Autonomous Driving**|Konstantin Kirchheim et.al|[paper](https://arxiv.org/abs/2612.06583)|[code](https://www.carlanomaly.de.)|-|
 |**2026-12-2**|**PhysTan: Physical Reference Geometry for Training-Free Few-Shot Multimodal 3D Anomaly Detection**|Ning Zhu et.al|[paper](https://arxiv.org/abs/2612.04157)|-|-|
 |**2026-12-1**|**Revisiting Few-Shot Multimodal Anomaly Detection without Heuristic Pre- and Post-Processing**|Moritz Aberle et.al|[paper](https://arxiv.org/abs/2612.02050)|-|-|
 |**2026-11-18**|**AggCLIP: Aggregating CLIP for Zero-Shot Multimodal Anomaly Detection**|Zhi Li et.al|[paper](https://arxiv.org/abs/2611.24643)|-|-|
@@ -157,7 +158,6 @@
 |**2026-7-7**|**Tuned Reverse Distillation: Enhancing Multimodal Industrial Anomaly Detection with Crossmodal Tuners**|Xinyue Liu et.al|[paper](https://arxiv.org/abs/2412.08949)|[code](https://github.com/hito2448/TRD.)|<details><summary>detail</summary>Accepted by TMM</details>|
 |**2026-7-4**|**Global Logic and Local Search: Dual-Stream Multimodal In-Context Learning for Verifiable Industrial Anomaly Detection**|Runzhi Deng et.al|[paper](https://arxiv.org/abs/2607.03817)|-|<details><summary>detail</summary>Accepted by ECCV 2026</details>|
 |**2026-7-2**|**CL-Anomaly: Layer-Adaptive Mixture-of-Experts with Multimodal Large Language Model for Continual Learning in Anomaly Detection**|Wen Dong et.al|[paper](https://arxiv.org/abs/2607.02930)|[code](https://github.com/WenDongyp/CL-Anomaly.)|-|
-|**2026-6-26**|**RobustMAD: Evaluating Real-World Robustness of Multimodal Small Language Models for Deployable Anomaly Detection Assistants**|Anushiya Arunan et.al|[paper](https://arxiv.org/abs/2607.16243)|[code](https://github.com/en-research/RobustMAD.)|<details><summary>detail</summary>Accepted for publication in Transactions on Machine Learning Research (TMLR)</details>|
 
 ## Vector Quantization
 
