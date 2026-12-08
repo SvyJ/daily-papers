@@ -7,12 +7,15 @@
 - [Vector Quantization](#Vector-Quantization)
 
 
-## Updated on 2026.12.07
+## Updated on 2026.12.08
 
 ## Defect Detection
 
 |Date|Title|Authors|PDF|Code|Comments|
 |:------|:---------------------|:---|:-|:-|:---|
+|**2026-12-6**|**Task- and Domain-Knowledge-Guided Regression Geometry and Scale-Guided Assignment for Industrial Defect Detection**|Lin Huang et.al|[paper](https://arxiv.org/abs/2612.10162)|-|-|
+|**2026-12-6**|**Adapt to the Light, Not to the Defects: Anchored Threshold Recalibration for Visual Anomaly Detection**|Jungwon Choi et.al|[paper](https://arxiv.org/abs/2612.09701)|-|-|
+|**2026-12-4**|**Scalable ultrasonic defect detection in aerospace composites: an assistive NDE 4.0 framework**|Ashiqur Rahman et.al|[paper](https://arxiv.org/abs/2501.14149)|[code](https://ai-2-ase.github.io/.)|<details><summary>detail</summary>An earlier version of the work was presented at the AI2ASE 2025 workshop at AAAI2025</details>|
 |**2026-11-23**|**Algorithms for Detecting Shape Defects in Concentrated Solar Power Plant Components**|J. M. Díaz-Báñez et.al|[paper](https://arxiv.org/abs/2611.30401)|-|-|
 |**2026-11-21**|**The Defect Is in the Arithmetic Between the Files: Static Detection of Exactly-Once Violations in Payment Pipelines**|Abhishek Sharma et.al|[paper](https://arxiv.org/abs/2611.31298)|[code](https://github.com/abhisheksharma2411/streamcheck)|-|
 |**2026-11-20**|**Morphology-Aware Sample Assignment: Overcoming IoU Insensitivity for Surface Defect Detection**|Pengfei Liu et.al|[paper](https://arxiv.org/abs/2606.13723)|-|-|
@@ -35,9 +38,6 @@
 |**2026-9-5**|**Spatial Attention Supervision for Defect Localization: Exploiting Ground-Truth Masks as Training Signal in Diffusion-Augmented Defect Detection**|Sajjad Rezvani Boroujeni et.al|[paper](https://arxiv.org/abs/2609.06232)|[code](https://github.com/Actual-Reality/Glass-Defect-Detection-Attention-Supervision)|-|
 |**2026-9-4**|**Robust Online Aero-Engine Blade Defect Detection via Dual-Alignment Test-Time Adaptation**|Zhaoyang Wang et.al|[paper](https://arxiv.org/abs/2610.00067)|-|<details><summary>detail</summary>This manuscript is conference PRCV 2026</details>|
 |**2026-9-3**|**ISP-AD: A Large-Scale Real-World Dataset for Advancing Industrial Anomaly Detection with Synthetic and Real Defects**|Paul J. Krassnig et.al|[paper](https://arxiv.org/abs/2503.04997)|[code](https://doi.org/10.5281/zenodo.14911042,)|-|
-|**2026-9-2**|**FuDU: A Fuzzy Dual-dimensional Uncertainty Framework for Streaming Active Learning in Industrial Defect Detection**|Zhaoyang Wang et.al|[paper](https://arxiv.org/abs/2609.02212)|[code](https://github.com/wangzhaoyang-508/FuDU.)|<details><summary>detail</summary>ECCV 2026</details>|
-|**2026-9-1**|**When Agents Implement Systems: A Case Study in Defects, Detection, and Evaluation Rigor**|Phanindra Reddy Madduru et.al|[paper](https://arxiv.org/abs/2609.01985)|-|-|
-|**2026-9-1**|**Integrated Laser Scanning and Image-Based Topology Optimization Techniques for Detection and Quantification of Visible and Subsurface Structural Defects**|Mehrdad Shafiei Dizaji et.al|[paper](https://arxiv.org/abs/2609.01808)|-|<details><summary>detail</summary>9</details>|
 
 ## Defect Segmentation
 
@@ -73,36 +73,39 @@
 
 |Date|Title|Authors|PDF|Code|Comments|
 |:------|:---------------------|:---|:-|:-|:---|
+|**2026-12-7**|**PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection**|Jayanth Shreekumar et.al|[paper](https://arxiv.org/abs/2612.11664)|-|-|
+|**2026-12-7**|**Dynamic Feedback-Guided Anomaly Detection under Adaptive Threats**|Ahamed Foisal et.al|[paper](https://arxiv.org/abs/2612.11099)|-|-|
+|**2026-12-7**|**TRACE: Training-Free Visual Anomaly Detection and Root-Cause Explanation for Multivariate Time Series**|Shashank Mishra et.al|[paper](https://arxiv.org/abs/2612.10987)|-|<details><summary>detail</summary>AAAI 2027</details>|
+|**2026-12-7**|**TanField: Local Geometric Reference Fields for Training-Free 3D Anomaly Detection**|Ning Zhu et.al|[paper](https://arxiv.org/abs/2612.10699)|-|-|
+|**2026-12-7**|**SSVP: Synergistic Semantic-Visual Prompting for Industrial Zero-Shot Anomaly Detection**|Chenhao Fu et.al|[paper](https://arxiv.org/abs/2601.09147)|-|-|
+|**2026-12-7**|**PointSimAD: Training-free Zero-shot 3D Anomaly Detection via Intrinsic Self-similarity**|Kaiqiang Li et.al|[paper](https://arxiv.org/abs/2612.10611)|-|-|
+|**2026-12-7**|**CoRE: Learning to Retrieve Context-Compatible Normal References for Multivariate Time Series Anomaly Detection**|Weixu Wang et.al|[paper](https://arxiv.org/abs/2612.10399)|-|<details><summary>detail</summary>AAAI 2027 accepted</details>|
+|**2026-12-6**|**VerdictAD: Few-Shot Anomaly Detection via Decision-Guided Refinement**|Shangquan Sun et.al|[paper](https://arxiv.org/abs/2611.02654)|[code](https://github.com/sgstq0811/VerdictAD-Jev-AD.)|-|
+|**2026-12-6**|**IntraRec: Untrained 3D Anomaly Detection via Intra-Instance Structural Recurrence**|Xuanming Cao et.al|[paper](https://arxiv.org/abs/2612.10232)|-|-|
+|**2026-12-6**|**Adapt to the Light, Not to the Defects: Anchored Threshold Recalibration for Visual Anomaly Detection**|Jungwon Choi et.al|[paper](https://arxiv.org/abs/2612.09701)|-|-|
+|**2026-12-6**|**CEDL: Centre-Enhanced Discriminative Learning for Anomaly Detection**|Zahra Zamanzadeh Darban et.al|[paper](https://arxiv.org/abs/2511.12388)|-|-|
+|**2026-12-6**|**Towards Context-Aware Cloud Anomaly Detection: Benchmark, Agent, and Analysis**|Xinkai Zou et.al|[paper](https://arxiv.org/abs/2508.01844)|-|<details><summary>detail</summary>Published at the AI Measurement Science Workshop at COLM 2026</details>|
+|**2026-12-6**|**Marginalizing Temporal Answers for Training-Free Video Anomaly Detection**|Inpyo Song et.al|[paper](https://arxiv.org/abs/2612.09485)|-|-|
+|**2026-12-6**|**Seeing Together, Reasoning Apart: Decoupled Key-Value Construction for Training-Free Video Anomaly Detection**|Inpyo Song et.al|[paper](https://arxiv.org/abs/2612.09472)|-|-|
+|**2026-12-5**|**OWA-LAD: Open-World Agentic Component Modeling for Training-Free Logical Anomaly Detection**|Chao Huang et.al|[paper](https://arxiv.org/abs/2612.04956)|-|-|
+|**2026-12-5**|**RAIL-GAD: Relation-Aware Inconsistency Learning for Cross-Domain Zero-Shot Node Anomaly Detection on Multiplex Graphs**|Chundong Liang et.al|[paper](https://arxiv.org/abs/2612.08801)|-|-|
+|**2026-12-4**|**Unsupervised Deep LSTM-Autoencoder for Anomaly Detection in GOOSE-Based Digital Substation**|Hong Nhung Nguyen et.al|[paper](https://arxiv.org/abs/2612.08172)|-|-|
 |**2026-12-3**|**CarlAnomaly: A Large-Scale Multimodal Anomaly Detection Benchmark for Autonomous Driving**|Konstantin Kirchheim et.al|[paper](https://arxiv.org/abs/2612.06583)|[code](https://www.carlanomaly.de.)|-|
 |**2026-12-3**|**DREP: Diffusion Response and Evolution Profiles for Multivariate Time Series Anomaly Detection**|Xu Su et.al|[paper](https://arxiv.org/abs/2612.05681)|-|<details><summary>detail</summary>AAAI 2027</details>|
 |**2026-12-3**|**PvP: Intent-Conditioned Anomaly Detection Against Tool Poisoning Attacks in Agentic AI**|Max de Leeuw et.al|[paper](https://arxiv.org/abs/2612.05593)|[code](https://github.com/imperador/anomaly-detection-agentic-ai)|<details><summary>detail</summary>This work has been submitted to the Journal of Information Security and Applications (JISA) for review</details>|
 |**2026-12-3**|**When Visual Adaptation Erodes Text Anchors: Cross-Model Anchor Sharing for Zero-Shot Anomaly Detection**|Wenyang Liu et.al|[paper](https://arxiv.org/abs/2612.05319)|[code](https://github.com/wenyang001/CoMAS.)|-|
 |**2026-12-3**|**The Good, the Bad, and the Spurious: Interpreting and Editing Sparse Features in Vision-Language Models for Video Anomaly Detection**|Juheon Park et.al|[paper](https://arxiv.org/abs/2612.05272)|-|-|
 |**2026-12-3**|**CADE: Continual Weakly-supervised Video Anomaly Detection with Ensembles**|Satoshi Hashimoto et.al|[paper](https://arxiv.org/abs/2512.06840)|-|<details><summary>detail</summary>WACV 2026</details>|
-|**2026-12-2**|**OWA-LAD: Open-World Agentic Component Modeling for Training-Free Logical Anomaly Detection**|Chao Huang et.al|[paper](https://arxiv.org/abs/2612.04956)|-|-|
 |**2026-12-2**|**PVBoost: Posterior-Calibrated Variance Boosting for Time-Series Anomaly Detection**|Qinghua Liu et.al|[paper](https://arxiv.org/abs/2612.04721)|-|-|
 |**2026-12-2**|**Superlog Photon 1.0: Matching Frontier LLM Accuracy in Log Anomaly Detection at 65,000x Lower Latency on CPU**|Arseniy Shishaev et.al|[paper](https://arxiv.org/abs/2612.04258)|[code](https://github.com/superloglabs/photon.)|-|
-|**2026-12-2**|**PhysTan: Physical Reference Geometry for Training-Free Few-Shot Multimodal 3D Anomaly Detection**|Ning Zhu et.al|[paper](https://arxiv.org/abs/2612.04157)|-|-|
-|**2026-12-2**|**Data-Usage Protocols in Industrial Anomaly Detection: A Critical Review of Comparison Boundaries and Deployment Requirements**|Jinshan Zhang et.al|[paper](https://arxiv.org/abs/2612.03819)|-|-|
-|**2026-12-2**|**Beyond Validity: Statistical Power Limits in the Joint Discovery Process of Conformal Anomaly Detection**|Oliver Hennhöfer et.al|[paper](https://arxiv.org/abs/2603.23205)|-|<details><summary>detail</summary>Substantially rewritten and retitled</details>|
-|**2026-12-2**|**CoMambaAD: Expanded Convolutional State Space Duality for Multiscale Time Series Anomaly Detection**|Rui Wang et.al|[paper](https://arxiv.org/abs/2612.03532)|-|-|
-|**2026-12-2**|**PRESS-AD: PCA Residuals for Encoder Supervision and Scoring in Few-Shot Industrial Anomaly Detection**|Bang An et.al|[paper](https://arxiv.org/abs/2612.03160)|-|-|
-|**2026-12-1**|**Renormaly: Reference-Anchored Renormalization for Anomaly Detection Under Distribution Shift**|Dat Cao et.al|[paper](https://arxiv.org/abs/2608.29112)|-|-|
-|**2026-12-1**|**SelectIAD: An Expert-Inspired Agent for Task-Adaptive Model Selection in Industrial Anomaly Detection**|Tanglong Feng et.al|[paper](https://arxiv.org/abs/2612.03071)|-|-|
-|**2026-12-1**|**A Label-Free Rule for Choosing Between Fixed, Shaped, and Adaptive Pseudo-Anomaly Sampling in 3D Anomaly Detection**|Ali Balapour et.al|[paper](https://arxiv.org/abs/2612.02950)|-|-|
-|**2026-12-1**|**Temporal Relational Fingerprint-Guided Normality Learning for Time-Series Anomaly Detection**|Junxin Lu et.al|[paper](https://arxiv.org/abs/2611.40311)|[code](https://github.com/JunxinLu001/ReFi-TS.)|-|
-|**2026-12-1**|**Revisiting Few-Shot Multimodal Anomaly Detection without Heuristic Pre- and Post-Processing**|Moritz Aberle et.al|[paper](https://arxiv.org/abs/2612.02050)|-|-|
-|**2026-12-1**|**Does Stronger CLIP Generalization Transfer to Zero-Shot Anomaly Detection?**|Jinwoo Jang et.al|[paper](https://arxiv.org/abs/2612.01956)|[code](https://github.com/jinwwo/TrendAD.)|-|
-|**2026-12-1**|**SF-DST: Adapting Vision-Language Models for Anomaly Detection via Asymmetric Modulation and A-LoRA**|Zhipeng Wang et.al|[paper](https://arxiv.org/abs/2612.01552)|-|<details><summary>detail</summary>Accepted by NeurIPS 2026</details>|
-|**2026-12-1**|**Antithetic Flow-Matching Residuals for Multi-Class Anomaly Detection**|Shayan Shashaani et.al|[paper](https://arxiv.org/abs/2612.01546)|[code](https://github.com/Vshayan/Antithetic-Flow-Matching.)|-|
-|**2026-12-1**|**Feature-Based Knowledge Distillation for Lightweight Vibration Sensing and Bearing Anomaly Detection**|Po-Heng Chou et.al|[paper](https://arxiv.org/abs/2612.01083)|-|-|
-|**2026-11-30**|**Does Continual Anomaly Detection Require Continual Training?**|Joongwon Chae et.al|[paper](https://arxiv.org/abs/2601.01856)|-|-|
-|**2026-11-30**|**ShiftBench: A Robustness Benchmark for Industrial Visual Anomaly Detection under Distribution Shift**|Farhad Nouri et.al|[paper](https://arxiv.org/abs/2612.00491)|[code](https://github.com/v-Farhad/ShiftBench.)|-|
 
 ## 3D Anomaly Detection
 
 |Date|Title|Authors|PDF|Code|Comments|
 |:------|:---------------------|:---|:-|:-|:---|
+|**2026-12-7**|**TanField: Local Geometric Reference Fields for Training-Free 3D Anomaly Detection**|Ning Zhu et.al|[paper](https://arxiv.org/abs/2612.10699)|-|-|
+|**2026-12-7**|**PointSimAD: Training-free Zero-shot 3D Anomaly Detection via Intrinsic Self-similarity**|Kaiqiang Li et.al|[paper](https://arxiv.org/abs/2612.10611)|-|-|
+|**2026-12-6**|**IntraRec: Untrained 3D Anomaly Detection via Intra-Instance Structural Recurrence**|Xuanming Cao et.al|[paper](https://arxiv.org/abs/2612.10232)|-|-|
 |**2026-12-2**|**PhysTan: Physical Reference Geometry for Training-Free Few-Shot Multimodal 3D Anomaly Detection**|Ning Zhu et.al|[paper](https://arxiv.org/abs/2612.04157)|-|-|
 |**2026-12-1**|**A Label-Free Rule for Choosing Between Fixed, Shaped, and Adaptive Pseudo-Anomaly Sampling in 3D Anomaly Detection**|Ali Balapour et.al|[paper](https://arxiv.org/abs/2612.02950)|-|-|
 |**2026-11-27**|**Reg4AD: Learning to Interpret Registration Discrepancies for Multi-Category 3D Anomaly Detection**|Xuanming Cao et.al|[paper](https://arxiv.org/abs/2611.37333)|-|-|
@@ -125,9 +128,6 @@
 |**2026-5-25**|**GS-CLIP: Zero-shot 3D Anomaly Detection by Geometry-Aware Prompt and Synergistic View Representation Learning**|Zehao Deng et.al|[paper](https://arxiv.org/abs/2602.19206)|[code](https://github.com/zhushengxinyue/GS-CLIP.)|<details><summary>detail</summary>Accepted by CVPR 2026</details>|
 |**2026-5-7**|**Align3D-AD: Cross-Modal Feature Alignment and Dual-Prompt Learning for Zero-shot 3D Anomaly Detection**|Letian Bai et.al|[paper](https://arxiv.org/abs/2605.05850)|-|-|
 |**2026-5-6**|**Two Steps Are All You Need: Efficient 3D Point Cloud Anomaly Detection with Consistency Models**|Pranav A et.al|[paper](https://arxiv.org/abs/2605.05372)|-|<details><summary>detail</summary>CVPR 2026</details>|
-|**2026-5-6**|**Learning Discriminative Signed Distance Functions from Multi-scale Level-of-detail Features for 3D Anomaly Detection**|Haibo Xiao et.al|[paper](https://arxiv.org/abs/2605.03437)|[code](https://anonymous.4open.science/r/DLF-3AD-DA61.)|-|
-|**2026-4-29**|**Breaking the Rigid Prior: Towards Articulated 3D Anomaly Detection**|Jinye Gan et.al|[paper](https://arxiv.org/abs/2604.26868)|-|-|
-|**2026-4-6**|**Synthesis4AD: Synthetic Anomalies are All You Need for 3D Anomaly Detection**|Yihan Sun et.al|[paper](https://arxiv.org/abs/2604.04658)|[code](https://github.com/hustCYQ/Synthesis4AD.)|-|
 
 ## Multimodal Anomaly Detection
 
@@ -163,7 +163,7 @@
 
 |Date|Title|Authors|PDF|Code|Comments|
 |:------|:---------------------|:---|:-|:-|:---|
-|**2026-12-3**|**E8Q: Near-Optimal Low-Bit Vector Quantization Leveraging E8 Lattice Geometry for Fast Vector Search**|Shuhang Lu et.al|[paper](https://arxiv.org/abs/2612.06162)|-|-|
+|**2026-12-7**|**E8Q: Near-Optimal Low-Bit Vector Quantization Leveraging E8 Lattice Geometry for Fast Vector Search**|Shuhang Lu et.al|[paper](https://arxiv.org/abs/2612.06162)|-|-|
 |**2026-12-2**|**How Much Precision Does FHRR Need? Hardware-Efficient Vector Symbolic Computing with Quantized Phases**|Shay Snyder et.al|[paper](https://arxiv.org/abs/2604.25939)|-|-|
 |**2026-11-30**|**SiftMax: Progressive MaxSim Reranking with Quantization Bounds for Multi-vector Retrieval**|Ximu Zeng et.al|[paper](https://arxiv.org/abs/2612.00706)|-|-|
 |**2026-11-27**|**WaveRVQ: Iterative Residual Vector Quantization in the Waveform Domain for Neural Audio Coding**|Jin Sakuma et.al|[paper](https://arxiv.org/abs/2611.36921)|-|<details><summary>detail</summary>IEEE SLT 2026</details>|
