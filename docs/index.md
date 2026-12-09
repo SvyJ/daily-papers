@@ -7,7 +7,7 @@
 - [Vector Quantization](#Vector-Quantization)
 
 
-## Updated on 2026.12.08
+## Updated on 2026.12.09
 
 ## Defect Detection
 
@@ -73,6 +73,8 @@
 
 |Date|Title|Authors|PDF|Code|Comments|
 |:------|:---------------------|:---|:-|:-|:---|
+|**2026-12-7**|**Vista: A Detect-then-Verify Framework for Zero-Shot Multivariate Time Series Anomaly Detection**|Yichun Wang et.al|[paper](https://arxiv.org/abs/2612.12423)|-|-|
+|**2026-12-7**|**Anomaly-Distilled Lightweight Transformers for Visual Anomaly Detection**|Ximiao Zhang et.al|[paper](https://arxiv.org/abs/2612.12232)|[code](https://github.com/cnulab/ADiT.)|<details><summary>detail</summary>Accepted by AAAI 2027</details>|
 |**2026-12-7**|**PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection**|Jayanth Shreekumar et.al|[paper](https://arxiv.org/abs/2612.11664)|-|-|
 |**2026-12-7**|**Dynamic Feedback-Guided Anomaly Detection under Adaptive Threats**|Ahamed Foisal et.al|[paper](https://arxiv.org/abs/2612.11099)|-|-|
 |**2026-12-7**|**TRACE: Training-Free Visual Anomaly Detection and Root-Cause Explanation for Multivariate Time Series**|Shashank Mishra et.al|[paper](https://arxiv.org/abs/2612.10987)|-|<details><summary>detail</summary>AAAI 2027</details>|
@@ -96,8 +98,6 @@
 |**2026-12-3**|**When Visual Adaptation Erodes Text Anchors: Cross-Model Anchor Sharing for Zero-Shot Anomaly Detection**|Wenyang Liu et.al|[paper](https://arxiv.org/abs/2612.05319)|[code](https://github.com/wenyang001/CoMAS.)|-|
 |**2026-12-3**|**The Good, the Bad, and the Spurious: Interpreting and Editing Sparse Features in Vision-Language Models for Video Anomaly Detection**|Juheon Park et.al|[paper](https://arxiv.org/abs/2612.05272)|-|-|
 |**2026-12-3**|**CADE: Continual Weakly-supervised Video Anomaly Detection with Ensembles**|Satoshi Hashimoto et.al|[paper](https://arxiv.org/abs/2512.06840)|-|<details><summary>detail</summary>WACV 2026</details>|
-|**2026-12-2**|**PVBoost: Posterior-Calibrated Variance Boosting for Time-Series Anomaly Detection**|Qinghua Liu et.al|[paper](https://arxiv.org/abs/2612.04721)|-|-|
-|**2026-12-2**|**Superlog Photon 1.0: Matching Frontier LLM Accuracy in Log Anomaly Detection at 65,000x Lower Latency on CPU**|Arseniy Shishaev et.al|[paper](https://arxiv.org/abs/2612.04258)|[code](https://github.com/superloglabs/photon.)|-|
 
 ## 3D Anomaly Detection
 
@@ -163,6 +163,8 @@
 
 |Date|Title|Authors|PDF|Code|Comments|
 |:------|:---------------------|:---|:-|:-|:---|
+|**2026-12-8**|**VQ-SAD: Vector Quantized Structure Aware Diffusion For Molecule Generation**|Farshad Noravesh et.al|[paper](https://arxiv.org/abs/2605.00354)|-|-|
+|**2026-12-7**|**PRQ: Vector Quantization with Pseudo-Random Implicit Codebooks**|Marina Neseem et.al|[paper](https://arxiv.org/abs/2612.11878)|-|<details><summary>detail</summary>32 Pages</details>|
 |**2026-12-7**|**E8Q: Near-Optimal Low-Bit Vector Quantization Leveraging E8 Lattice Geometry for Fast Vector Search**|Shuhang Lu et.al|[paper](https://arxiv.org/abs/2612.06162)|-|-|
 |**2026-12-2**|**How Much Precision Does FHRR Need? Hardware-Efficient Vector Symbolic Computing with Quantized Phases**|Shay Snyder et.al|[paper](https://arxiv.org/abs/2604.25939)|-|-|
 |**2026-11-30**|**SiftMax: Progressive MaxSim Reranking with Quantization Bounds for Multi-vector Retrieval**|Ximu Zeng et.al|[paper](https://arxiv.org/abs/2612.00706)|-|-|
@@ -186,6 +188,4 @@
 |**2026-10-26**|**Divide et Calibra: Multiclass Local Calibration via Vector Quantization**|Cesare Barbera et.al|[paper](https://arxiv.org/abs/2605.21060)|-|<details><summary>detail</summary>the Fortieth Annual Conference on Neural Information Processing System (NeurIPS 2026)</details>|
 |**2026-10-26**|**Transporting Quantiles to Codebook: Scalable Vector Quantization without Codebook Collapse**|Yuwei Zeng et.al|[paper](https://arxiv.org/abs/2610.34828)|-|-|
 |**2026-10-22**|**SQuAT: Spherical Lattice Vector Quantization-Aware Training**|Sebastian Loeschcke et.al|[paper](https://arxiv.org/abs/2610.31412)|-|-|
-|**2026-10-22**|**Extreme Compression of Per-Layer Embeddings via Cross-Layer Latent Vector Quantization**|Jiacheng Liu et.al|[paper](https://arxiv.org/abs/2610.31309)|[code](https://github.com/VILA-Lab/optic)|<details><summary>detail</summary>Code at https://github</details>|
-|**2026-10-19**|**VQActFlow: Vector-Quantized Action Mode Steering for Multi-Task Robot Manipulation**|Zhigen Zhao et.al|[paper](https://arxiv.org/abs/2606.21600)|[code](https://vqactflow.github.io/vqactflow/)|-|
 
