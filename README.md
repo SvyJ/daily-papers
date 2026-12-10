@@ -7,7 +7,7 @@
 - [Vector Quantization](#Vector-Quantization)
 
 
-## Updated on 2026.12.09
+## Updated on 2026.12.10
 
 ## Defect Detection
 
@@ -73,9 +73,13 @@
 
 |Date|Title|Authors|PDF|Code|Comments|
 |:------|:---------------------|:---|:-|:-|:---|
+|**2026-12-9**|**PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection**|Jayanth Shreekumar et.al|[paper](https://arxiv.org/abs/2612.11664)|-|-|
+|**2026-12-9**|**Detecting and localizing network anomalies from end-to-end active measurements**|Petya Vasileva et.al|[paper](https://arxiv.org/abs/2612.15079)|-|-|
+|**2026-12-9**|**ClouDens: Operational Context-Aware Anomaly Detection for Large-scale Cloud System Monitoring**|Thu T. H. Doan et.al|[paper](https://arxiv.org/abs/2607.18127)|-|-|
+|**2026-12-9**|**Conditioning on Control: A Latent World Model for Cross-Plant Anomaly Detection**|Luyao Wang et.al|[paper](https://arxiv.org/abs/2612.14630)|-|-|
+|**2026-12-8**|**CompActAD: Composition-Activated Nearest-Neighbor Matching for Language-Free Few-Shot Visual Anomaly Detection**|Thomas Lai et.al|[paper](https://arxiv.org/abs/2612.14091)|-|-|
 |**2026-12-7**|**Vista: A Detect-then-Verify Framework for Zero-Shot Multivariate Time Series Anomaly Detection**|Yichun Wang et.al|[paper](https://arxiv.org/abs/2612.12423)|-|-|
 |**2026-12-7**|**Anomaly-Distilled Lightweight Transformers for Visual Anomaly Detection**|Ximiao Zhang et.al|[paper](https://arxiv.org/abs/2612.12232)|[code](https://github.com/cnulab/ADiT.)|<details><summary>detail</summary>Accepted by AAAI 2027</details>|
-|**2026-12-7**|**PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection**|Jayanth Shreekumar et.al|[paper](https://arxiv.org/abs/2612.11664)|-|-|
 |**2026-12-7**|**Dynamic Feedback-Guided Anomaly Detection under Adaptive Threats**|Ahamed Foisal et.al|[paper](https://arxiv.org/abs/2612.11099)|-|-|
 |**2026-12-7**|**TRACE: Training-Free Visual Anomaly Detection and Root-Cause Explanation for Multivariate Time Series**|Shashank Mishra et.al|[paper](https://arxiv.org/abs/2612.10987)|-|<details><summary>detail</summary>AAAI 2027</details>|
 |**2026-12-7**|**TanField: Local Geometric Reference Fields for Training-Free 3D Anomaly Detection**|Ning Zhu et.al|[paper](https://arxiv.org/abs/2612.10699)|-|-|
@@ -94,10 +98,6 @@
 |**2026-12-4**|**Unsupervised Deep LSTM-Autoencoder for Anomaly Detection in GOOSE-Based Digital Substation**|Hong Nhung Nguyen et.al|[paper](https://arxiv.org/abs/2612.08172)|-|-|
 |**2026-12-3**|**CarlAnomaly: A Large-Scale Multimodal Anomaly Detection Benchmark for Autonomous Driving**|Konstantin Kirchheim et.al|[paper](https://arxiv.org/abs/2612.06583)|[code](https://www.carlanomaly.de.)|-|
 |**2026-12-3**|**DREP: Diffusion Response and Evolution Profiles for Multivariate Time Series Anomaly Detection**|Xu Su et.al|[paper](https://arxiv.org/abs/2612.05681)|-|<details><summary>detail</summary>AAAI 2027</details>|
-|**2026-12-3**|**PvP: Intent-Conditioned Anomaly Detection Against Tool Poisoning Attacks in Agentic AI**|Max de Leeuw et.al|[paper](https://arxiv.org/abs/2612.05593)|[code](https://github.com/imperador/anomaly-detection-agentic-ai)|<details><summary>detail</summary>This work has been submitted to the Journal of Information Security and Applications (JISA) for review</details>|
-|**2026-12-3**|**When Visual Adaptation Erodes Text Anchors: Cross-Model Anchor Sharing for Zero-Shot Anomaly Detection**|Wenyang Liu et.al|[paper](https://arxiv.org/abs/2612.05319)|[code](https://github.com/wenyang001/CoMAS.)|-|
-|**2026-12-3**|**The Good, the Bad, and the Spurious: Interpreting and Editing Sparse Features in Vision-Language Models for Video Anomaly Detection**|Juheon Park et.al|[paper](https://arxiv.org/abs/2612.05272)|-|-|
-|**2026-12-3**|**CADE: Continual Weakly-supervised Video Anomaly Detection with Ensembles**|Satoshi Hashimoto et.al|[paper](https://arxiv.org/abs/2512.06840)|-|<details><summary>detail</summary>WACV 2026</details>|
 
 ## 3D Anomaly Detection
 
