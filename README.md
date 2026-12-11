@@ -7,7 +7,7 @@
 - [Vector Quantization](#Vector-Quantization)
 
 
-## Updated on 2026.12.10
+## Updated on 2026.12.11
 
 ## Defect Detection
 
@@ -73,6 +73,15 @@
 
 |Date|Title|Authors|PDF|Code|Comments|
 |:------|:---------------------|:---|:-|:-|:---|
+|**2026-12-10**|**Budgeted Memory Updates and Selective High-Resolution Refinement for Few-Shot Industrial Anomaly Detection**|Zicong Chen et.al|[paper](https://arxiv.org/abs/2612.16943)|[code](https://github.com/snowgoose1975/Few-Shot-Industrial-Visual-Anomaly-Detection.)|-|
+|**2026-12-10**|**MedAD-R1: Consistency-Reinforced Policy Optimization for Interpretable Medical Anomaly Detection**|Haitao Zhang et.al|[paper](https://arxiv.org/abs/2602.01081)|[code](https://github.com/zhtstar/MedAD-R1.)|<details><summary>detail</summary>AAAI 2027 (Main Technical Track)</details>|
+|**2026-12-10**|**SAFE: Enhancing Time Series Anomaly Detection with Spectral-Anchor Guided Flow Matching**|Yuxuan Li et.al|[paper](https://arxiv.org/abs/2612.16613)|-|-|
+|**2026-12-10**|**SAFE-GAD: Camouflage-Aware Graph Anomaly Detection with Spatial-Spectral Representation Learning and Frequency-Gated Scoring**|Enguang Zuo et.al|[paper](https://arxiv.org/abs/2612.16459)|-|-|
+|**2026-12-10**|**GRAND: Reframing and Mitigating Domain Shift from a Role-and-Normality Perspective for Generalist Graph Anomaly Detection**|Haoran Dan et.al|[paper](https://arxiv.org/abs/2612.16458)|-|-|
+|**2026-12-10**|**OSBAD: An Open-Source Benchmark of Statistical and Machine-Learning Anomaly Detection Methods for Battery Applications**|Mei-Chin Pang et.al|[paper](https://arxiv.org/abs/2511.01745)|-|-|
+|**2026-12-10**|**When Can Pseudo Anomalies Replace Real Ones? The AnomSwap Benchmark for Visual Anomaly Detection and Localization**|Baizhi Wang et.al|[paper](https://arxiv.org/abs/2612.16332)|[code](https://github.com/Badgewho/AnomSwap)|<details><summary>detail</summary>Code</details>|
+|**2026-12-10**|**Reference Contamination in Time-Series Anomaly Detection: Lessons from a 28,700-Meter Water Utility Deployment**|Ebenezer Tarubinga et.al|[paper](https://arxiv.org/abs/2612.16283)|-|-|
+|**2026-12-9**|**CMRC: Consistent Multi-level Representation Calibration for Cross-Domain Zero-Shot Anomaly Detection**|Hangxu Fang et.al|[paper](https://arxiv.org/abs/2612.16016)|-|<details><summary>detail</summary>Preprint version</details>|
 |**2026-12-9**|**PIC-VAE: A Physics-Informed Causal Variational Autoencoder for Real-Time Anomaly Detection**|Jayanth Shreekumar et.al|[paper](https://arxiv.org/abs/2612.11664)|-|-|
 |**2026-12-9**|**Detecting and localizing network anomalies from end-to-end active measurements**|Petya Vasileva et.al|[paper](https://arxiv.org/abs/2612.15079)|-|-|
 |**2026-12-9**|**ClouDens: Operational Context-Aware Anomaly Detection for Large-scale Cloud System Monitoring**|Thu T. H. Doan et.al|[paper](https://arxiv.org/abs/2607.18127)|-|-|
@@ -89,15 +98,6 @@
 |**2026-12-6**|**VerdictAD: Few-Shot Anomaly Detection via Decision-Guided Refinement**|Shangquan Sun et.al|[paper](https://arxiv.org/abs/2611.02654)|[code](https://github.com/sgstq0811/VerdictAD-Jev-AD.)|-|
 |**2026-12-6**|**IntraRec: Untrained 3D Anomaly Detection via Intra-Instance Structural Recurrence**|Xuanming Cao et.al|[paper](https://arxiv.org/abs/2612.10232)|-|-|
 |**2026-12-6**|**Adapt to the Light, Not to the Defects: Anchored Threshold Recalibration for Visual Anomaly Detection**|Jungwon Choi et.al|[paper](https://arxiv.org/abs/2612.09701)|-|-|
-|**2026-12-6**|**CEDL: Centre-Enhanced Discriminative Learning for Anomaly Detection**|Zahra Zamanzadeh Darban et.al|[paper](https://arxiv.org/abs/2511.12388)|-|-|
-|**2026-12-6**|**Towards Context-Aware Cloud Anomaly Detection: Benchmark, Agent, and Analysis**|Xinkai Zou et.al|[paper](https://arxiv.org/abs/2508.01844)|-|<details><summary>detail</summary>Published at the AI Measurement Science Workshop at COLM 2026</details>|
-|**2026-12-6**|**Marginalizing Temporal Answers for Training-Free Video Anomaly Detection**|Inpyo Song et.al|[paper](https://arxiv.org/abs/2612.09485)|-|-|
-|**2026-12-6**|**Seeing Together, Reasoning Apart: Decoupled Key-Value Construction for Training-Free Video Anomaly Detection**|Inpyo Song et.al|[paper](https://arxiv.org/abs/2612.09472)|-|-|
-|**2026-12-5**|**OWA-LAD: Open-World Agentic Component Modeling for Training-Free Logical Anomaly Detection**|Chao Huang et.al|[paper](https://arxiv.org/abs/2612.04956)|-|-|
-|**2026-12-5**|**RAIL-GAD: Relation-Aware Inconsistency Learning for Cross-Domain Zero-Shot Node Anomaly Detection on Multiplex Graphs**|Chundong Liang et.al|[paper](https://arxiv.org/abs/2612.08801)|-|-|
-|**2026-12-4**|**Unsupervised Deep LSTM-Autoencoder for Anomaly Detection in GOOSE-Based Digital Substation**|Hong Nhung Nguyen et.al|[paper](https://arxiv.org/abs/2612.08172)|-|-|
-|**2026-12-3**|**CarlAnomaly: A Large-Scale Multimodal Anomaly Detection Benchmark for Autonomous Driving**|Konstantin Kirchheim et.al|[paper](https://arxiv.org/abs/2612.06583)|[code](https://www.carlanomaly.de.)|-|
-|**2026-12-3**|**DREP: Diffusion Response and Evolution Profiles for Multivariate Time Series Anomaly Detection**|Xu Su et.al|[paper](https://arxiv.org/abs/2612.05681)|-|<details><summary>detail</summary>AAAI 2027</details>|
 
 ## 3D Anomaly Detection
 
@@ -163,6 +163,7 @@
 
 |Date|Title|Authors|PDF|Code|Comments|
 |:------|:---------------------|:---|:-|:-|:---|
+|**2026-12-10**|**Spatial Strategies, Not Actions: Vector-Quantized Geodesics as Tools for LLM-Driven Agents**|Gabriel Turinici et.al|[paper](https://arxiv.org/abs/2610.00613)|-|<details><summary>detail</summary>MSC Class:68T05</details>|
 |**2026-12-8**|**VQ-SAD: Vector Quantized Structure Aware Diffusion For Molecule Generation**|Farshad Noravesh et.al|[paper](https://arxiv.org/abs/2605.00354)|-|-|
 |**2026-12-7**|**PRQ: Vector Quantization with Pseudo-Random Implicit Codebooks**|Marina Neseem et.al|[paper](https://arxiv.org/abs/2612.11878)|-|<details><summary>detail</summary>32 Pages</details>|
 |**2026-12-7**|**E8Q: Near-Optimal Low-Bit Vector Quantization Leveraging E8 Lattice Geometry for Fast Vector Search**|Shuhang Lu et.al|[paper](https://arxiv.org/abs/2612.06162)|-|-|
@@ -187,5 +188,4 @@
 |**2026-10-27**|**CoS-VQ: Coordinated Shared-Scale Vector Quantization for Large Language Models**|Zukang Xu et.al|[paper](https://arxiv.org/abs/2610.37336)|[code](https://github.com/xzktx003/Cos_VQ.)|-|
 |**2026-10-26**|**Divide et Calibra: Multiclass Local Calibration via Vector Quantization**|Cesare Barbera et.al|[paper](https://arxiv.org/abs/2605.21060)|-|<details><summary>detail</summary>the Fortieth Annual Conference on Neural Information Processing System (NeurIPS 2026)</details>|
 |**2026-10-26**|**Transporting Quantiles to Codebook: Scalable Vector Quantization without Codebook Collapse**|Yuwei Zeng et.al|[paper](https://arxiv.org/abs/2610.34828)|-|-|
-|**2026-10-22**|**SQuAT: Spherical Lattice Vector Quantization-Aware Training**|Sebastian Loeschcke et.al|[paper](https://arxiv.org/abs/2610.31412)|-|-|
 
